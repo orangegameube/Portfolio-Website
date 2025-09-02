@@ -11,8 +11,7 @@ My main motivation for creating this project was found in my desire to learn Rea
 
 ## Challenges and Reflection
 * Firstly, this project took quite a while because it was my very first time making anything with React JS and Tailwind CSS. Although I have lots of HTML, CSS, and JavaScript experience, I struggled a lot with this project through having to teach myself so many different concepts, as React is incredibly different from how HTML normally works, and Node Package Manager was something I had never heard of prior to this project. I had to learn npm syntax and techniques entirely from scratch, which definitely increased the amount of time I spent on this project.
-* Secondly, I struggled a lot with 
-* Last but not least, I had a plethora of problems deploying the finished site using both Github Pages and Vercel. When I initially completed the project, I was excited to deploy it, but to my surprised, Githib couldn't locate any of my files, and the website displayed as a blank page! I tried everything from editing workflows to source folders, but nothing seemed to work until I changed the homepage, predeploy, and deploy on my package.json file. Throughout the struggle, I learned a lot about how building and deploying websites works.
+* I also had a plethora of problems deploying the finished site using both Github Pages and Vercel. When I initially completed the project, I was excited to deploy it, but to my surprised, Githib couldn't locate any of my files, and the website displayed as a blank page! I tried everything from editing workflows to source folders, but nothing seemed to work until I changed the homepage, predeploy, and deploy on my package.json file. Throughout the struggle, I learned a lot about how building and deploying websites works.
 
 
 [![Athena Award Badge](https://img.shields.io/endpoint?url=https%3A%2F%2Faward.athena.hackclub.com%2Fapi%2Fbadge)](https://award.athena.hackclub.com?utm_source=readme)
